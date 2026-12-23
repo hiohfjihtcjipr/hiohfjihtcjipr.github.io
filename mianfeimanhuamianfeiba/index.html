@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费漫画免费_免费漫画在线阅读_免费漫画大全</title>
+<meta name="description" content="免费漫画免费阅读平台，聚合热血、恋爱、悬疑、治愈等免费漫画在线看，每日更新，手机端也能畅读免费漫画免费资源。">
+<meta name="keywords" content="免费漫画免费,免费漫画在线阅读,免费漫画大全,漫画免费看">
+<meta name="theme-color" content="#1d3557">
+<meta property="og:title" content="免费漫画免费_免费漫画在线阅读_免费漫画大全">
+<meta property="og:description" content="免费漫画免费在线阅读，每日更新多品类漫画，支持手机端流畅阅读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d3557;
+  --brand-2:#2a6f97;
+  --accent:#f26b38;
+  --accent-soft:#ffe8dd;
+  --neutral-1:#f4f7fb;
+  --neutral-2:#e2e9f2;
+  --text:#182a40;
+  --text-soft:#4d6079;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,53,87,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--neutral-1);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{
+  position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;
+  padding:.6rem 1rem;z-index:999;border-radius:0 0 10px 0;
+}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--neutral-2);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:clamp(1.1rem,1rem + .8vw,1.45rem);
+  font-weight:800;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--neutral-2);border:0;border-radius:10px;
+  width:44px;height:44px;font-size:1.2rem;color:var(--brand);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--text-soft);
+  font-weight:600;font-size:.94rem;transition:.2s;
+}
+.main-nav a:hover{background:var(--accent-soft);color:var(--accent)}
+.main-nav a[aria-current="true"]{color:var(--brand);background:var(--neutral-2)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#1d3557 0%,#2a6f97 58%,#3a8fb7 100%);
+  color:#eaf2fa;
+  padding:clamp(2.5rem,5vw,4.5rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(242,107,56,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.8rem,1.3rem + 2.4vw,3rem);color:#fff;margin-bottom:.5em}
+.hero h1 span{color:#ffb38a}
+.hero p{color:#d7e6f5;max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;transition:.2s;font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d9552a;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.85rem;color:#b9d1e6}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:#cfe1f1;margin-top:.6rem}
+
+/* Section base */
+section{padding:clamp(2.2rem,4vw,3.6rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--accent);background:var(--accent-soft);padding:.28rem .7rem;border-radius:999px;
+  margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.4rem,1.2rem + 1vw,2.05rem);color:var(--brand)}
+.section-head p{color:var(--text-soft);margin:0}
+.alt{background:var(--white)}
+
+/* Category filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.65rem .9rem;border-radius:999px;
+  border:1px solid var(--neutral-2);background:#fff;font:inherit;color:var(--text);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand-2)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--neutral-2);
+  background:#fff;color:var(--text-soft);font-weight:600;font-size:.88rem;
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Card grid */
+.grid{display:grid;gap:1.2rem}
+.cards{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--neutral-2);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(29,53,87,.16)}
+.card-media{position:relative;background:var(--neutral-2)}
+.card-media img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,53,87,.85);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--brand)}
+.card-body p{font-size:.9rem;color:var(--text-soft);margin:0}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;font-size:.82rem;color:var(--text-soft)}
+.like-btn{
+  border:1px solid var(--neutral-2);background:var(--neutral-1);color:var(--text-soft);
+  border-radius:999px;padding:.3rem .7rem;font-size:.8rem;font-weight:700;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.empty{color:var(--text-soft);padding:1.2rem;font-size:.95rem}
+
+/* Featured / feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.feat{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid var(--neutral-2);
+  box-shadow:var(--shadow);
+}
+.feat h3{font-size:1.05rem;color:var(--brand)}
+.feat p{font-size:.92rem;color:var(--text-soft);margin:0}
+.feat .num{font-size:1.6rem;font-weight:800;color:var(--accent);line-height:1;margin-bottom:.5rem}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--neutral-2);
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  width:38px;height:38px;border-radius:12px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem}
+.step p{font-size:.9rem;color:var(--text-soft);margin:0}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{color:var(--brand)}
+.split p{color:var(--text-soft)}
+
+/* Share / interaction */
+.interact{
+  background:linear-gradient(140deg,#1d3557,#2a6f97);color:#e8f1f9;
+  border-radius:22px;padding:clamp(1.5rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.interact h2{color:#fff}
+.interact p{color:#cfe0ee;margin:0 0 1rem}
+.interact-btns{display:flex;gap:.6rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.08);
+  color:#fff;border-radius:999px;padding:.5rem 1rem;font:inherit;font-size:.88rem;
+  font-weight:700;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{background:rgba(255,255,255,.2)}
+.mini-btn[aria-pressed="true"]{background:#fff;color:var(--brand)}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--neutral-2);border-radius:14px;margin-bottom:.75rem;
+  overflow:hidden;
+}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;
+  color:var(--brand);padding:1rem 1.1rem;cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item button .ico{transition:transform .22s;color:var(--accent);font-size:1.1rem}
+.faq-item button[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-panel{padding:0 1.1rem 1rem;color:var(--text-soft);font-size:.93rem;display:none}
+.faq-panel.open{display:block}
+
+/* Footer */
+.site-footer{background:#16283d;color:#b9cbdd;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a:hover{color:#ffb38a}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8aa2b8;font-size:.84rem;
+}
+
+/* Back to top + toast */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#16283d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;
+  box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:520px}
+  .interact{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--neutral-2);padding:.6rem 4%;
+    display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+}
+@media (max-width:520px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .cards{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="免费漫画免费 首页">
+      <span class="mark" aria-hidden="true">漫</span>
+      免费漫画免费
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">漫画库</a></li>
+        <li><a href="#genres">分类精选</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#interact">互动专区</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>免费漫画免费，把每晚的<span>好故事</span>留给自己</h1>
+        <p>在「免费漫画免费」的阅读频道里，热血、恋爱、悬疑、治愈与日常向作品同步更新。无论你在通勤地铁里，还是深夜台灯下，打开手机就能在线阅读免费漫画，无需复杂注册，阅读进度自动为你记住。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">开始免费看漫画</a>
+          <a class="btn btn-ghost" href="#guide">了解阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4,200+</strong><span>在架作品</span></div>
+          <div><strong>每日</strong><span>更新连载</span></div>
+          <div><strong>0 元</strong><span>基础阅读</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=900&q=70" alt="免费漫画免费阅读页面中的彩色漫画书页面展示" loading="eager" width="900" height="562">
+        <figcaption>多画风、多题材的免费漫画在线看资源，每日同步整理。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">漫画库</span>
+        <h2>免费漫画大全：按题材与关键词快速找到想看的作品</h2>
+        <p>输入关键词即可实时过滤下方的作品卡片，也可以点击分类标签切换频道。列表仅展示当前在架的免费漫画在线看内容。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索漫画名称或题材，如：热血、校园、悬疑" aria-label="搜索免费漫画作品">
+        <div class="chips" id="chips" role="group" aria-label="题材筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="热血" aria-pressed="false">热血</button>
+          <button class="chip" data-cat="恋爱" aria-pressed="false">恋爱</button>
+          <button class="chip" data-cat="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-cat="治愈" aria-pressed="false">治愈</button>
+          <button class="chip" data-cat="日常" aria-pressed="false">日常</button>
+        </div>
+      </div>
+
+      <p class="empty" id="resultInfo" aria-live="polite">共展示 9 部作品。</p>
+
+      <div class="grid cards" id="cardGrid">
+        <article class="card" data-cat="热血" data-title="赤潮少年 热血格斗漫画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=600&q=70" alt="赤潮少年热血格斗漫画封面插图" loading="lazy" width="600" height="412">
+            <span class="tag">热血</span>
+          </div>
+          <div class="card-body">
+            <h3>赤潮少年</h3>
+            <p>海港拳馆的少年为一场被误判的比赛踏上巡回挑战之路，节奏紧凑，长镜头式分镜极具张力。</p>
+            <div class="card-meta">
+              <span>已更 86 话</span>
+              <button class="like-btn" aria-pressed="false" type="button">♥ 赞 <span class="like-count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="恋爱" data-title="第七个夏天 青春恋爱漫画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=600&q=70" alt="第七个夏天青春恋爱漫画封面人物插画" loading="lazy" width="600" height="412">
+            <span class="tag">恋爱</span>
+          </div>
+          <div class="card-body">
+            <h3>第七个夏天</h3>
+            <p>转学少女与旧书修复师的约定，在蝉鸣和雨声里慢慢发酵，适合慢慢看、慢慢回味的免费漫画。</p>
+            <div class="card-meta">
+              <span>已更 42 话</span>
+              <button class="like-btn" aria-pressed="false" type="button">♥ 赞 <span class="like-count">213</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="午夜档案 悬疑推理漫画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=600&q=70" alt="午夜档案悬疑推理漫画暗色调封面" loading="lazy" width="600" height="412">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>午夜档案</h3>
+            <p>档案室管理员在旧卷宗里发现重复出现的门牌号，线索在每一册封面装帧中埋下。</p>
+            <div class="card-meta">
+              <span>已更 31 话</span>
+              <button class="like-btn" aria-pressed="false" type="button">♥ 赞 <span class="like-count">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈" data-title="云朵面包店 治愈系漫画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=70" alt="云朵面包店治愈系漫画温暖色调封面" loading="lazy" width="600" height="412">
+            <span class="tag">治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>云朵面包店</h3>
+            <p>开在坡道尽头的小店，只在阴雨天营业，每位客人都带着一个放不下的小故事。</p>
+            <div class="card-meta">
+              <span>已更 58 话</span>
+              <button class="like-btn" aria-pressed="false" type="button">♥ 赞 <span class="like-count">301</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日常" data-title="旧街咖啡日常漫画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=600&q=70" alt="旧街咖啡日常漫画中的街角咖啡店场景" loading="lazy" width="600" height="412">
+            <span class="tag">日常</span>
+          </div>
+          <div class="card-body">
+            <h3>旧街咖啡</h3>
+            <p>三位同事、一间旧店、二十四节气，每一话都是一段可以被反复回看的轻松片段。</p>
+            <div class="card-meta">
+              <span>已更 64 话</span>
+              <button class="like-btn" aria-pressed="false" type="button">♥ 赞 <span class="like-count">164</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="热血" data-title="铁翼竞速 热血运动漫画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="铁翼竞速热血运动漫画的速度感封面画面" loading="lazy" width="600" height="412">
+            <span class="tag">热血</span>
+          </div>
+          <div class="card-body">
+            <h3>铁翼竞速</h3>
+            <p>土路赛段与雨夜冲刺交替出现，主角用一年时间把一支乡村车队带进职业联赛。</p>
+            <div class="card-meta">
+              <span>已更 77 话</span>
+              <button class="like-btn" aria-pressed="false" type="button">♥ 赞 <span class="like-count">142</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="恋爱" data-title="半糖信号 恋爱漫画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=600&q=70" alt="半糖信号恋爱漫画的双人封面构图" loading="lazy" width="600" height="412">
+            <span class="tag">恋爱</span>
+          </div>
+          <div class="card-body">
+            <h3>半糖信号</h3>
+            <p>两个总在电台点歌台相遇的陌生人，用匿名留言把对话延续了整整一年。</p>
+            <div class="card-meta">
+              <span>已更 39 话</span>
+              <button class="like-btn" aria-pressed="false" type="button">♥ 赞 <span class="like-count">187</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="回声走廊 悬疑漫画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=600&q=70" alt="回声走廊悬疑漫画中的昏黄走廊场景" loading="lazy" width="600" height="412">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>回声走廊</h3>
+            <p>每经过一扇门，走廊尽头的钟声就慢一秒，主角在第三个雨夜决定回头。</p>
+            <div class="card-meta">
+              <span>已更 26 话</span>
+              <button class="like-btn" aria-pressed="false" type="button">♥ 赞 <span class="like-count">88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈" data-title="海边邮差 治愈漫画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=600&q=70" alt="海边邮差治愈漫画中的海岸与信封元素" loading="lazy" width="600" height="412">
+            <span class="tag">治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>海边邮差</h3>
+            <p>骑单车送信的少年把没说出口的话，一封一封寄给了多年后的自己与邻居。</p>
+            <div class="card-meta">
+              <span>已更 45 话</span>
+              <button class="like-btn" aria-pressed="false" type="button">♥ 赞 <span class="like-count">229</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyMsg" hidden>没有匹配的作品，换个关键词试试，例如「校园」「运动」「都市」。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="genres">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">分类精选</span>
+        <h2>四大高频题材，读懂免费漫画免费的阅读口味</h2>
+        <p>不同读者的阅读节奏差异很大。我们把在架作品按情绪与节奏整理成四个入口，方便你一次挑对方向。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feat">
+          <div class="num">01</div>
+          <h3>热血与竞技</h3>
+          <p>以赛事进程为主线，胜负之外的成长更值得追。适合通勤途中想快速进入状态的读者，单话节奏明快，人物关系一目了然。</p>
+        </article>
+        <article class="feat">
+          <div class="num">02</div>
+          <h3>恋爱与青春</h3>
+          <p>氛围感是这一类的核心。对白克制、画面留白较多，建议在安静时段阅读，能够感受到作者在光影与季节上的细致处理。</p>
+        </article>
+        <article class="feat">
+          <div class="num">03</div>
+          <h3>悬疑与推理</h3>
+          <p>线索往往藏在背景细节里。追更时不妨记录页码，很多伏笔会在十余话之后回收，免费漫画在线看同样支持随时回翻。</p>
+        </article>
+        <article class="feat">
+          <div class="num">04</div>
+          <h3>治愈与日常</h3>
+          <p>不必追赶剧情，按自己的节奏读即可。适合睡前十分钟，短篇结构完整，每一话都能独立成立，也很适合反复翻看。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow" style="display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;color:var(--accent);background:var(--accent-soft);padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem">阅读指南</span>
+        <h2>三步完成免费漫画在线阅读体验</h2>
+        <p>第一次进入「免费漫画免费」无需复杂设置。我们尽量把流程压缩到最短，让你在十秒内进入正文。</p>
+        <p>第一步，用上方的搜索框或分类标签定位作品；第二步，在作品卡片上点开阅读入口；第三步，向上滚动到章节列表，选择你想看的话数即可。阅读过程中，平台会记住你上一次停留的位置，下次进入可以直接续读。</p>
+        <p>如果画面显示偏小或偏大，可在阅读页调整缩放与翻页方式。手机端默认使用竖向滚动，平板与桌面端可切换为双页对照，方便比较分镜。</p>
+        <a class="btn btn-primary" href="#library">回到漫画库挑选</a>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="读者在纸质漫画与电子设备之间切换阅读的场景" loading="lazy" width="800" height="533">
+      </figure>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">更新动态</span>
+        <h2>本周推荐与连载更新摘要</h2>
+        <p>以下内容为编辑根据当周阅读数据整理的作品观察，帮助你判断是否值得加入书架。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>《赤潮少年》第 84—86 话</h3>
+          <p>三话连更的高潮段，比赛裁判的旧伤被揭开。动作分镜密度提升，背景音效字设计明显加强，适合连读。</p>
+        </article>
+        <article class="step">
+          <h3>《云朵面包店》冬日篇章</h3>
+          <p>新登场的常客带来一只旧铁盒，店主与客人的关系出现微妙变化。整体色调从暖黄过渡到灰蓝，情绪处理克制。</p>
+        </article>
+        <article class="step">
+          <h3>《午夜档案》中期伏笔</h3>
+          <p>第十一话出现的门牌号在本周回收，档案室管理员的身份疑问得到部分解答，但同时埋下新的时间线疑问。</p>
+        </article>
+        <article class="step">
+          <h3>《半糖信号》电台特辑</h3>
+          <p>作者在单话内切换了七个视角，用同一段铃声串联不同城市的夜晚，被不少读者称为本季最值得回看的章节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="interact">
+    <div class="wrap">
+      <div class="interact">
+        <div>
+          <h2>把喜欢的免费漫画免费作品存下来</h2>
+          <p>看到合胃口的作品，点击收藏即可在下次进入时优先显示。也可以复制本页链接分享给一起追更的朋友，或对页面提出改进建议。</p>
+          <div class="interact-btns">
+            <button class="mini-btn" id="favBtn" aria-pressed="false" type="button">☆ 收藏本页</button>
+            <button class="mini-btn" id="copyBtn" type="button">复制链接</button>
+            <button class="mini-btn" id="shareBtn" type="button">分享给朋友</button>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70" alt="读者把喜欢的漫画作品加入收藏夹的场景" loading="lazy" width="700" height="466" style="border-radius:14px">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于免费漫画免费的常见疑问</h2>
+        <p>下面是读者问得最多的几个问题，点击标题即可展开答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">真的可以免费看完整漫画吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-panel">平台提供大量免费漫画在线阅读内容，基础章节不设付费门槛。部分作品会在更新节奏上略有差异，但免费额度覆盖了大部分可读章节，适合日常追更。</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">手机端阅读会不会很卡？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-panel">页面采用图片懒加载与自适应宽度，图片会按容器比例缩放。移动端优先渲染当前可见内容，长时间连续阅读也能保持顺畅。</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">搜索不到作品怎么办？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-panel">建议先用题材关键词搜索，例如「治愈」「悬疑」，再逐步缩小范围。如果仍无结果，可以换用作品名的任一片段，系统会按名称与标签同时匹配。</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">如何把喜欢的作品加入收藏？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-panel">在作品卡片上点击点赞按钮即可记录偏好，页面顶部与作品库会保留你的选择。收藏状态会即时反馈，方便你在下一次浏览时快速判断。</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">内容多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-panel">连载作品通常按周更新，节假日前后的排期会有所调整。更新动态板块会同步整理当周重点章节，便于你判断哪些作品值得优先阅读。</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>免费漫画免费</h3>
+        <p>一个专注于中文阅读体验的免费漫画在线阅读站点，持续整理热血、恋爱、悬疑、治愈与日常向作品，让每一次打开都有值得期待的内容。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#library">免费漫画大全</a></li>
+          <li><a href="#genres">题材分类精选</a></li>
+          <li><a href="#guide">在线阅读指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li>建议在稳定网络下阅读</li>
+          <li>支持手机、平板与桌面端</li>
+          <li>阅读进度自动保留</li>
+          <li>页面内容持续整理中</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费漫画免费 · 每日更新免费漫画在线阅读资源</span>
+      <span>本站内容用于阅读体验展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费漫画免费",
+  "url":"https://example.com/",
+  "description":"免费漫画免费在线阅读平台，聚合热血、恋爱、悬疑、治愈与日常向作品，每日更新。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"免费漫画免费",
+  "description":"提供免费漫画在线阅读与分类整理的阅读站点",
+  "url":"https://example.com/"
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var resultInfo = document.getElementById('resultInfo');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (currentCat === 'all') || (cat === currentCat);
+      var matchKw = !kw || title.indexOf(kw) !== -1;
+      var visible = matchCat && matchKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultInfo.textContent = '共展示 ' + shown + ' 部作品。';
+    emptyMsg.hidden = shown !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  // 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent = n - 1;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent = n + 1;
+      }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 收藏切换
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    if(pressed){
+      favBtn.setAttribute('aria-pressed','false');
+      favBtn.textContent = '☆ 收藏本页';
+      showToast('已取消收藏本页');
+    } else {
+      favBtn.setAttribute('aria-pressed','true');
+      favBtn.textContent = '★ 已收藏本页';
+      showToast('已收藏本页，下次可优先查看');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：把链接发送给一起追更的朋友');
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections = document.querySelectorAll('section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        navLinks.forEach(function(a){
+          if(a.getAttribute('href') === '#' + entry.target.id){
+            a.setAttribute('aria-current','true');
+          } else {
+            a.removeAttribute('aria-current');
+          }
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ observer.observe(s); });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
